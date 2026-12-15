@@ -1,0 +1,8 @@
+{
+  // Site vitrine du Wicked Bar (Soi 6, Pattaya), servi par Cloudflare Workers Static Assets.
+  "name": "wicked-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}

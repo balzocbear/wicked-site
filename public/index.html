@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Wicked Bar · Soi 6 Pattaya</title>
+<meta name="claude:search" content="One-page showcase website for Wicked Bar, a neon green party bar on Soi 6, Pattaya. Visitors see the girls, the upcoming birthday parties, the live stream and tip links, and find the bar on a map. Black and neon green look, in English, Korean, Japanese, Chinese and Thai.">
+<meta name="description" content="Wicked Bar, party girls bar on Soi 6, Pattaya. Loud music, cold drinks, crazy nights and the wildest girls on Soi 6. Open every day 4PM till 2AM. 20+ only.">
+<meta name="theme-color" content="#040604">
+<meta property="og:title" content="Wicked Bar · Soi 6 Pattaya">
+<meta property="og:description" content="Soi 6 madness starts here. Open every day 4PM till 2AM.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og-wicked.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wicked Bar, Soi 6 Pattaya">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/img/og-wicked.jpg">
+<link rel="icon" href="assets/logo/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Outfit:wght@400;500;700;800&family=Noto+Sans+Thai:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=6">
+<script>try{ if(sessionStorage.getItem('wkd-in')) document.documentElement.classList.add('in'); }catch(e){}</script>
+</head>
+<body>
+
+<!-- 1. INTRO -->
+<div class="intro" id="intro" aria-label="Wicked Bar">
+  <div class="in-bg" aria-hidden="true"><video class="in-vid" muted playsinline loop autoplay preload="auto" disablepictureinpicture></video></div>
+  <div class="in-ui">
+    <img class="in-logo" alt="Wicked Bar Soi 6">
+    <p class="in-line" data-t="introLine"></p>
+    <button class="enter" id="enterBtn" type="button"><span data-t="enter"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></button>
+  </div>
+  <button class="in-snd chip" type="button" data-snd aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-t="sound"></span></button>
+  <button class="in-skip chip" id="skipBtn" type="button"><span data-t="skip"></span></button>
+</div>
+
+<!-- fond fixe -->
+<div class="bg" aria-hidden="true"><i class="glow g1"></i><i class="glow g2"></i><div class="bg-lines"></div></div>
+
+<!-- 2. EN-TÊTE -->
+<header class="top">
+  <div class="top-l">
+    <p class="status chip" id="status" aria-live="polite"><i aria-hidden="true"></i><span></span></p>
+    <a class="sup-btn chip" id="supBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span class="s-long" data-t="support"></span><span class="s-short" data-t="supportShort"></span></a>
+    <a class="live-btn chip" id="liveBtn" target="_blank" rel="noopener"><i aria-hidden="true"></i><span data-t="live"></span></a>
+  </div>
+  <nav class="pill" aria-label="Menu">
+    <a href="#bar" data-t="navBar"></a>
+    <a href="#events" data-t="navEvents"></a>
+    <a class="pill-logo" href="#home" aria-label="Wicked Bar"><img alt="Wicked Bar"></a>
+    <a href="#girls" data-t="navGirls"></a>
+    <a href="#find" data-t="navFind"></a>
+  </nav>
+  <div class="top-act">
+    <div class="lang-dd">
+      <button class="lang-btn chip" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span class="lang-cur">EN</span></button>
+      <div class="lang-menu" role="menu" hidden>
+        <button type="button" role="menuitem" data-lang="en">English</button><button type="button" role="menuitem" data-lang="ko">한국어</button><button type="button" role="menuitem" data-lang="ja">日本語</button><button type="button" role="menuitem" data-lang="zh">中文</button><button type="button" role="menuitem" data-lang="th">ไทย</button>
+      </div>
+    </div>
+    <button class="snd chip" type="button" data-snd aria-pressed="false" aria-label="Sound"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
+  </div>
+</header>
+
+<!-- barre du bas (téléphone) -->
+<a class="legend-fab" href="#pack"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l-1.5 9a3.5 3.5 0 0 1-7 0zM12 15.5V21M8.5 21h7"/></svg><span data-t="legendBtn"></span></a>
+<nav class="tabbar" aria-label="Menu">
+  <a href="#bar"><svg viewBox="0 0 24 24"><path d="M5 4h14l-2.2 16H7.2zM6 9.5h12"/><path d="M9.5 13v3"/></svg><span data-t="navBar"></span></a>
+  <a href="#events"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10.5h16M8.5 3.5v5M15.5 3.5v5"/><path d="M12 12.6l1.1 2.1 2.3.3-1.7 1.6.4 2.3-2.1-1.1-2.1 1.1.4-2.3-1.7-1.6 2.3-.3z"/></svg><span data-t="navEvents"></span></a>
+  <a class="tab-mid" href="#live" aria-label="Live"><em><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><b>LIVE</b></em></a>
+  <a href="#girls"><svg viewBox="0 0 24 24"><path d="M2.5 11.5C5 7.8 7.6 6.8 9.6 8.2c1 .7 1.7.7 2.4.2.7-.5 1.4-.5 2.4-.2 2-1.4 4.6-.4 7.1 3.3-2.5 4-6 6-9.5 6s-7-2-9.5-6z"/><path d="M2.5 11.5c3 1 6 1.4 9.5 1.4s6.5-.4 9.5-1.4"/></svg><span data-t="navGirls"></span></a>
+  <a href="#find"><svg viewBox="0 0 24 24"><path d="M12 2.5v19M12 5h6.5l2.5 2.5-2.5 2.5H12M12 12.5H5.5L3 15l2.5 2.5H12"/></svg><span data-t="navFind"></span></a>
+</nav>
+
+<main>
+  <!-- 3. ACCUEIL -->
+  <section class="hero" id="home">
+    <div class="hero-media" aria-hidden="true"><img class="hero-img" alt=""><video class="hero-img hero-vid" muted playsinline loop autoplay preload="auto" disablepictureinpicture></video><div class="hero-shade"></div></div>
+    <div class="wrap hero-in">
+      <div class="hero-txt">
+        <p class="status m-status" aria-hidden="true"><i></i><span></span></p>
+        <h1 data-h="tagline"></h1>
+        <p class="lead" data-t="heroSub"></p>
+        <div class="ctas">
+          <a class="btn" href="#girls" data-t="ctaGirls"></a>
+          <a class="btn ghost" href="#events" data-t="ctaEvents"></a>
+        </div>
+      </div>
+    </div>
+    <a class="next-ev" id="nextEv" href="#events" hidden></a>
+  </section>
+
+  <!-- 4. LE BAR -->
+  <section class="sec bar" id="bar">
+    <div class="bar-bg" aria-hidden="true"></div>
+    <div class="wrap bar-in">
+      <div class="bar-txt reveal">
+        <p class="kicker"><b>01</b><span data-t="barKicker"></span></p>
+        <h2 data-h="barTitle"></h2>
+        <div class="bar-desc" id="barLines"></div>
+        <div class="facts">
+          <span class="fact"><b>Soi 6</b><em>Pattaya</em></span>
+          <span class="fact"><b id="barHours"></b><em data-t="everyday"></em></span>
+          <span class="fact"><b>20+</b><em data-t="idTxt"></em></span>
+        </div>
+        <a class="btn legend" href="#pack"><span data-t="legendBtn"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      </div>
+    </div>
+    <div class="wrap pack" id="pack">
+      <header class="pack-top reveal">
+        <p class="pack-h"><span data-t="pack"></span></p>
+        <p class="pack-sub" data-t="packSub"></p>
+      </header>
+      <div class="racks" id="racks"></div>
+      <p class="pack-how reveal" data-t="packHow"></p>
+      <ol class="steps reveal" id="steps"></ol>
+    </div>
+  </section>
+
+  <!-- 5. EVENTS -->
+  <section class="sec events" id="events">
+    <div class="wrap">
+      <header class="head reveal">
+        <p class="kicker"><b>02</b><span data-t="eventsKicker"></span></p>
+        <h2 data-h="eventsTitle"></h2>
+        <p class="sub" data-t="eventsSub"></p>
+      </header>
+      <div class="evs" id="evList"></div>
+    </div>
+  </section>
+
+  <!-- 6. LES FILLES -->
+  <section class="sec girls" id="girls">
+    <div class="wrap">
+      <header class="head center reveal">
+        <p class="kicker"><b>03</b><span data-t="girlsKicker"></span></p>
+        <h2 data-h="girlsTitle"></h2>
+        <p class="sub" data-t="girlsSub"></p>
+      </header>
+      <div class="g-grid" id="girlsGrid"></div>
+    </div>
+  </section>
+
+  <!-- 7. LIVE + SUPPORT -->
+  <section class="sec live" id="live">
+    <div class="wrap">
+      <header class="head reveal">
+        <p class="kicker"><b>04</b><span data-t="liveKicker"></span></p>
+        <h2 data-h="liveTitle"></h2>
+        <p class="sub" data-t="liveSub"></p>
+      </header>
+      <div class="lv-grid">
+        <a class="lv-card yt reveal" id="liveCard" target="_blank" rel="noopener">
+          <span class="lv-media"><img alt="" loading="lazy"><span class="lv-tag"><i></i>LIVE</span><span class="lv-play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></span>
+          <span class="lv-cap"><b data-t="liveCard"></b><em>@WBS6LivePattaya</em><span class="btn sm" data-t="liveCta"></span></span>
+        </a>
+        <a class="lv-card tip reveal" id="supCard" target="_blank" rel="noopener">
+          <span class="lv-media"><img alt="" loading="lazy"><span class="lv-heart"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span></span>
+          <span class="lv-cap"><b data-t="supportCard"></b><em data-t="supportTxt"></em><span class="btn sm pink" data-t="supportCta"></span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. ACCÈS -->
+  <section class="sec find" id="find">
+    <div class="wrap find-in">
+      <div class="find-txt reveal">
+        <p class="kicker"><b>05</b><span data-t="findKicker"></span></p>
+        <h2 data-h="findTitle"></h2>
+        <div class="info">
+          <div class="row"><span data-t="address"></span><b id="addr"></b></div>
+          <div class="row"><span data-t="hours"></span><b id="hours"></b></div>
+        </div>
+        <p class="follow" data-t="follow"></p>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div class="map reveal">
+        <div class="map-frame" id="mapFrame"><iframe title="Wicked Bar, Soi 6, Pattaya" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+        <div class="map-card"><div><b>Wicked Bar</b><span>Soi 6 · Pattaya</span></div><a class="btn sm" id="mapLink" target="_blank" rel="noopener" data-t="openMaps"></a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 9. FOOTER -->
+<footer class="foot">
+  <div class="foot-glow" aria-hidden="true"></div>
+  <img class="foot-logo" alt="Wicked Bar Soi 6">
+  <div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ko">한국어</button><button type="button" data-lang="ja">日本語</button><button type="button" data-lang="zh">中文</button><button type="button" data-lang="th">ไทย</button></div>
+  <p class="small" data-t="footer"></p>
+  <p class="small">© <span id="year"></span> Wicked Bar · Soi 6</p>
+</footer>
+
+<!-- visionneuse photos -->
+<div class="lb" id="lb" hidden>
+  <button class="lb-x" type="button" aria-label="Close">×</button>
+  <button class="lb-nav prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <img alt="">
+  <button class="lb-nav next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <p class="lb-count"></p>
+</div>
+
+<script src="js/content.js?v=6"></script>
+<script src="js/main.js?v=6"></script>
+</body>
+</html>
