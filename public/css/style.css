@@ -533,3 +533,7 @@ h2{font-size:clamp(2.7rem,7vw,5.2rem)}
 
 /* téléphone : Menu et recrutement passent sur une 2e ligne sous Open / Support / Live */
 @media (max-width:820px){ .top-l{flex-wrap:wrap;row-gap:6px} }
+
+/* bouton recrutement thaï : même vert que Live, texte noir */
+.job-btn{background:var(--g);border-color:var(--g);color:#031003;font-weight:800;box-shadow:0 0 16px rgba(57,255,20,.45)}
+.job-btn:hover{background:var(--lime)}
