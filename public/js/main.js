@@ -337,8 +337,6 @@ function observe(){
 
 $('#year').textContent = new Date().getFullYear();
 safe(intro); safe(hero); safe(photos); safe(map); safe(applyLang); safe(observe);
-})();
-
 /* ---------- boutons Menu + recrutement ---------- */
 function topBtns(){
   const menuSrc = () => { const m = C.menu || {}; return m[document.documentElement.lang] || m[(window.LANG || '')] || m.en || ''; };
@@ -354,3 +352,6 @@ function topBtns(){
   if (jb){ jb.hidden = !C.jobFlyer; jb.addEventListener('click', () => lb([C.jobFlyer], 0)); }
 }
 safe(topBtns);
+})();
+
+
