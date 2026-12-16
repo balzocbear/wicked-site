@@ -241,22 +241,27 @@ function hero(){
 }
 
 /* ---------- photos ---------- */
-const girls = (C.girls || []).map(g => g.src);
+const VIDS = C.videos || [];
+const girls = (C.girls || []).map(g => g.src).concat(VIDS.map(v => v.video));
 function photos(){
   $('.pill-logo img').src = C.logoFlat || C.logo; $('.foot-logo').src = C.logo;
   $('#girlsGrid').innerHTML = (C.girls || []).map((g, i) => `<button class="gcard reveal" type="button" data-i="${i}" aria-label="Photo ${i + 1}">
     <span class="ph"><img src="${esc(g.thumb || g.src)}" alt="" loading="lazy"></span>
     <span class="num">${String(i + 1).padStart(2, '0')}</span>
-    ${g.name ? `<span class="nm">${esc(g.name)}</span>` : ''}</button>`).join('');
+    ${g.name ? `<span class="nm">${esc(g.name)}</span>` : ''}</button>`).join('')
+    + VIDS.map((v, k) => `<button class="gcard vcard reveal" type="button" data-i="${(C.girls || []).length + k}" aria-label="Video ${k + 1}">
+    <span class="ph"><img src="${esc(v.thumb || '')}" alt="" loading="lazy"></span><span class="vplay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></button>`).join('');
   $$('#girlsGrid .gcard').forEach(b => b.addEventListener('click', () => lb(girls, +b.dataset.i)));
 }
 
 /* visionneuse photos */
 const LB = { list: [], i: 0 };
 function lb(list, i){ LB.list = list; LB.i = i; $('#lb').hidden = false; document.body.style.overflow = 'hidden'; lbShow(); }
-function lbShow(){ const n = LB.list.length; LB.i = (LB.i + n) % n; $('#lb img').src = LB.list[LB.i]; $('.lb-count').textContent = `${LB.i + 1} / ${n}`;
+function lbShow(){ const n = LB.list.length; LB.i = (LB.i + n) % n; const u = LB.list[LB.i], isV = /\.mp4$/i.test(u), im = $('#lb img'), vd = $('#lb video');
+  vd.pause(); im.hidden = isV; vd.hidden = !isV;
+  if (isV){ vd.src = u; vd.muted = true; vd.play().catch(() => {}); } else { vd.removeAttribute('src'); im.src = u; } $('.lb-count').textContent = `${LB.i + 1} / ${n}`;
   $$('.lb-nav').forEach(b => b.hidden = n < 2); }
-function lbClose(){ $('#lb').hidden = true; document.body.style.overflow = ''; }
+function lbClose(){ $('#lb video').pause(); $('#lb').hidden = true; document.body.style.overflow = ''; }
 $('.lb-x').addEventListener('click', lbClose);
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') lbClose(); });
 $('.lb-nav.prev').addEventListener('click', () => { LB.i--; lbShow(); });
@@ -332,3 +337,12 @@ function observe(){
 $('#year').textContent = new Date().getFullYear();
 safe(intro); safe(hero); safe(photos); safe(map); safe(applyLang); safe(observe);
 })();
+
+/* ---------- boutons Menu + recrutement ---------- */
+function topBtns(){
+  const menuSrc = () => { const m = C.menu || {}; return m[document.documentElement.lang] || m[(window.LANG || '')] || m.en || ''; };
+  const mb = $('#menuBtn'), jb = $('#jobBtn');
+  if (mb){ mb.hidden = !(C.menu && C.menu.en); mb.addEventListener('click', () => { const u = menuSrc(); if (u) lb([u], 0); }); }
+  if (jb){ jb.hidden = !C.jobFlyer; jb.addEventListener('click', () => lb([C.jobFlyer], 0)); }
+}
+safe(topBtns);

@@ -57,6 +57,25 @@ window.WICKED = {
     return { src: `assets/girls/girl-${n}.webp`, thumb: `assets/girls/girl-${n}-s.webp`, name: "" };
   }),
 
+  /* vidéos de la galerie (après les photos, sans son : la musique du site joue) */
+  videos: [
+    { video: "assets/gallery/video-01.mp4", thumb: "assets/gallery/video-01-s.webp" },
+    { video: "assets/gallery/video-02.mp4", thumb: "assets/gallery/video-02-s.webp" },
+    { video: "assets/gallery/video-03.mp4", thumb: "assets/gallery/video-03-s.webp" },
+    { video: "assets/gallery/video-04.mp4", thumb: "assets/gallery/video-04-s.webp" },
+    { video: "assets/gallery/video-05.mp4", thumb: "assets/gallery/video-05-s.webp" },
+    { video: "assets/gallery/video-06.mp4", thumb: "assets/gallery/video-06-s.webp" },
+    { video: "assets/gallery/video-07.mp4", thumb: "assets/gallery/video-07-s.webp" },
+    { video: "assets/gallery/video-08.mp4", thumb: "assets/gallery/video-08-s.webp" },
+    { video: "assets/gallery/video-09.mp4", thumb: "assets/gallery/video-09-s.webp" }
+  ],
+
+  /* ---------- BOUTONS DU HAUT : MENU + RECRUTEMENT ----------
+     menu : une image par langue (en, th, ko, ja, zh). Langue manquante = image anglaise.
+     Vide = bouton caché. */
+  menu: { en: "", th: "", ko: "", ja: "", zh: "" },
+  jobFlyer: "",   // flyer qui s'ouvre avec « สมัครงานร่วมทีมกับเรา »
+
   /* ---------- EVENTS ----------
      date = le jour de la soirée (AAAA-MM-JJ, heure de Bangkok).
      Une soirée passée disparaît toute seule le lendemain à la fermeture. */
@@ -87,6 +106,7 @@ window.WICKED = {
      *mot* = mot en vert néon */
   text: {
     en: {
+      menuBtn: "Menu", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "Soi 6 · Pattaya · 20+", enter: "Let's party", skip: "Skip", sound: "Sound",
       navBar: "The Bar", navEvents: "Events", navGirls: "Girls", navLive: "Live", navFind: "Find us",
       live: "LIVE", support: "Support the girls", supportShort: "Support",
@@ -112,6 +132,7 @@ window.WICKED = {
       follow: "Follow the madness", tbc: "to confirm", footer: "Drink responsibly · 20+ only · Soi 6, Pattaya"
     },
     ko: {
+      menuBtn: "메뉴", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "소이 6 · 파타야 · 20+", enter: "파티 시작", skip: "건너뛰기", sound: "사운드",
       navBar: "바", navEvents: "이벤트", navGirls: "걸즈", navLive: "라이브", navFind: "오시는 길",
       live: "LIVE", support: "걸즈 응원하기", supportShort: "응원",
@@ -137,6 +158,7 @@ window.WICKED = {
       follow: "광란 팔로우", tbc: "확인 중", footer: "적당히 마셔요 · 20세 이상 · 파타야 소이 6"
     },
     ja: {
+      menuBtn: "メニュー", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "ソイ6 · パタヤ · 20+", enter: "パーティーへ", skip: "スキップ", sound: "サウンド",
       navBar: "バー", navEvents: "イベント", navGirls: "ガールズ", navLive: "ライブ", navFind: "アクセス",
       live: "LIVE", support: "ガールズを応援", supportShort: "応援",
@@ -162,6 +184,7 @@ window.WICKED = {
       follow: "マッドネスをフォロー", tbc: "確認中", footer: "お酒はほどほどに · 20歳以上 · パタヤ ソイ6"
     },
     zh: {
+      menuBtn: "菜单", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "Soi 6 · 芭提雅 · 20+", enter: "开始派对", skip: "跳过", sound: "声音",
       navBar: "酒吧", navEvents: "活动", navGirls: "美女", navLive: "直播", navFind: "位置",
       live: "直播", support: "支持美女们", supportShort: "支持",
@@ -187,6 +210,7 @@ window.WICKED = {
       follow: "关注我们", tbc: "待确认", footer: "理性饮酒 · 仅限 20 岁以上 · 芭提雅 Soi 6"
     },
     th: {
+      menuBtn: "เมนู", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "ซอย 6 · พัทยา · 20+", enter: "ไปปาร์ตี้กัน", skip: "ข้าม", sound: "เสียง",
       navBar: "บาร์", navEvents: "อีเวนต์", navGirls: "สาวๆ", navLive: "ไลฟ์", navFind: "แผนที่",
       live: "LIVE", support: "สนับสนุนสาวๆ", supportShort: "สนับสนุน",

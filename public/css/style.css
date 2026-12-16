@@ -502,3 +502,12 @@ h2{font-size:clamp(2.7rem,7vw,5.2rem)}
   .foot{padding-bottom:calc(150px + var(--safe-b))}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* vidéos dans la galerie */
+.vcard .vplay{position:absolute;z-index:3;inset:0;display:grid;place-items:center;pointer-events:none}
+.vcard .vplay svg{width:54px;height:54px;padding:12px;border-radius:50%;fill:#000;background:var(--g);box-shadow:0 0 24px rgba(57,255,20,.7)}
+.lb video{max-width:min(92vw,900px);max-height:84svh;box-shadow:0 0 60px rgba(57,255,20,.18)}
+.lb video[hidden],.lb img[hidden]{display:none}
+/* boutons Menu + recrutement */
+.menu-btn[hidden],.job-btn[hidden]{display:none}
+.job-btn{background:linear-gradient(135deg,#f7d774,#c9962b);color:#111;font-weight:800;border-color:#f7d774;box-shadow:0 0 16px rgba(247,215,116,.5)}
