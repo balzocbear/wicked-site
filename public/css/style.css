@@ -530,3 +530,6 @@ h2{font-size:clamp(2.7rem,7vw,5.2rem)}
   *,*::before,*::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
   .glow{filter:none;animation:none!important;will-change:auto;-webkit-mask:radial-gradient(closest-side,#000 25%,transparent);mask:radial-gradient(closest-side,#000 25%,transparent)}
 }
+
+/* téléphone : Menu et recrutement passent sur une 2e ligne sous Open / Support / Live */
+@media (max-width:820px){ .top-l{flex-wrap:wrap;row-gap:6px} }

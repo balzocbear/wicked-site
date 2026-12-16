@@ -203,7 +203,7 @@ function intro(){
   $('[data-snd]', box).addEventListener('click', () => { sndTouched = true; });
   $('#enterBtn').addEventListener('click', () => {
     if (!sndTouched || SND.on) setSound(true, 'party');
-    safe(() => burst($('#enterBtn'), 1));
+    /* plus de confettis à l'entrée (demande d'Alex) */
     box.classList.add('out'); document.body.style.overflow = '';
     try { sessionStorage.setItem('wkd-in', '1'); } catch (e) {}
     setTimeout(() => box.remove(), 1000);
