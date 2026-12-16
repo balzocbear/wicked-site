@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Wicked Bar · Soi 6 Pattaya</title>
+<script src="js/agegate.js?v=1" data-bar="Wicked Bar"></script>
 <meta name="claude:search" content="One-page showcase website for Wicked Bar, a neon green party bar on Soi 6, Pattaya. Visitors see the girls, the upcoming birthday parties, the live stream and tip links, and find the bar on a map. Black and neon green look, in English, Korean, Japanese, Chinese and Thai.">
 <meta name="description" content="Wicked Bar, party girls bar on Soi 6, Pattaya. Loud music, cold drinks, crazy nights and the wildest girls on Soi 6. Open every day 4PM till 2AM. 20+ only.">
 <meta name="theme-color" content="#040604">
@@ -20,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Outfit:wght@400;500;700;800&family=Noto+Sans+Thai:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/style.css?v=8">
 <script>try{ if(sessionStorage.getItem('wkd-in')) document.documentElement.classList.add('in'); }catch(e){}</script>
 </head>
 <body>
@@ -198,6 +199,10 @@
 </footer>
 
 <!-- visionneuse photos -->
+<div class="dmenu" id="dmenu" role="dialog" aria-modal="true" hidden>
+  <button class="dm-x" type="button" aria-label="Close">×</button>
+  <div class="dm-in"><h2 class="dm-t" data-t="menuTitle"></h2><div class="dm-cols" id="dmCols"></div><p class="dm-note" data-t="menuNote"></p></div>
+</div>
 <div class="lb" id="lb" hidden>
   <button class="lb-x" type="button" aria-label="Close">×</button>
   <button class="lb-nav prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -207,7 +212,7 @@
   <p class="lb-count"></p>
 </div>
 
-<script src="js/content.js?v=7"></script>
-<script src="js/main.js?v=7"></script>
+<script src="js/content.js?v=8"></script>
+<script src="js/main.js?v=8"></script>
 </body>
 </html>

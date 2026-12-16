@@ -10,8 +10,8 @@ window.WICKED = {
     hoursTodo: false,                  // horaires des flyers : tous les jours 16:00 – 02:00
     open: "16:00",
     close: "02:00",
-    address: "Soi 6, Pattaya, Chonburi",
-    mapQuery: "Wicked Bar Soi 6 Pattaya",
+    address: "WVRP+XCV, Soi 6, Muang Pattaya, Bang Lamung, Chon Buri 20150",
+    mapQuery: "WVRP+XCV Pattaya",
     mapUrl: "",                        // vide = recherche Google Maps « Wicked Bar Soi 6 Pattaya »
     mapEmbed: "",                      // vide = carte Google Maps de la même recherche (coller ici le lien « Intégrer une carte » pour l'épingle exacte)
     live: "https://www.youtube.com/@WBS6LivePattaya",
@@ -73,8 +73,9 @@ window.WICKED = {
   /* ---------- BOUTONS DU HAUT : MENU + RECRUTEMENT ----------
      menu : une image par langue (en, th, ko, ja, zh). Langue manquante = image anglaise.
      Vide = bouton caché. */
-  menu: { en: "", th: "", ko: "", ja: "", zh: "" },
-  jobFlyer: "",   // flyer qui s'ouvre avec « สมัครงานร่วมทีมกับเรา »
+  /* Menu des boissons traduit selon la langue du site. Ligne = [nom, prix THB] ; nom simple = marque, { en, ko, ja, zh, th } = traduit. */
+  drinkMenu: [{"cat": {"en": "Spirits", "ko": "주류", "ja": "スピリッツ", "zh": "烈酒", "th": "สุรา"}, "items": [["Absolut Vodka", 165], ["Kulov Vodka", 135], ["Grey Goose Vodka", 220], ["Smirnoff Vodka", 165], [{"en": "House vodka", "ko": "하우스 보드카", "ja": "ハウスウォッカ", "zh": "店家伏特加", "th": "วอดก้าเฮาส์"}, 135], ["Jack Daniel's", 165], ["Jim Beam", 140], ["Jameson", 155], ["Southern Comfort", 155], ["Captain Morgan Dark", 140], ["Captain Morgan Gold", 160], ["Malibu Rum", 130], ["Bacardi Rum", 140], ["Gordon's Gin", 155], ["Gilbey's Gin", 135], ["Bombay Gin", 170], ["Jägermeister", 155], ["Fireball", 160], ["Black Label", 180], ["Red Label", 140], ["J&B Whiskey", 135], ["Chivas", 160], ["Hennessy VSOP", 300], ["Havana Club", 160], ["Canadian Club", 160], ["Campari", 140], ["Cointreau", 150], ["Amaretto", 135], ["SangSom", 90], ["Baileys", 150], ["Kahlúa", 150], ["Patrón Tequila", 240], ["Sierra Tequila", 150], ["Tequila Rose", 140], [{"en": "House tequila", "ko": "하우스 데킬라", "ja": "ハウステキーラ", "zh": "店家龙舌兰", "th": "เตกีล่าเฮาส์"}, 150], ["Blend 285", 90], ["Blue Curaçao", 150], ["Regency", 160], ["Bundaberg", 160], [{"en": "Sambuca white", "ko": "삼부카 화이트", "ja": "サンブーカ ホワイト", "zh": "白杉布卡", "th": "ซัมบูกา ไวท์"}, 140], [{"en": "Peppermint", "ko": "페퍼민트", "ja": "ペパーミント", "zh": "薄荷酒", "th": "เปปเปอร์มินต์"}, 150], ["B52", 160], ["Black Russian", 200], ["White Russian", 240], ["Jägerbomb", 165], [{"en": "Soju", "ko": "소주", "ja": "焼酎（ソジュ）", "zh": "烧酒", "th": "โซจู"}, 120]]}, {"cat": {"en": "Beers", "ko": "맥주", "ja": "ビール", "zh": "啤酒", "th": "เบียร์"}, "items": [["Chang", 105], ["Leo", 105], ["Singha", 105], ["San Miguel Light", 120], ["San Miguel Zero", 120], ["Heineken", 120], ["Heineken Zero", 120], ["Tiger", 105], ["My Beer", 105], ["Thatchers Gold", 250], ["Smirnoff Ice", 135], ["SPY", 115]]}, {"cat": {"en": "Lady drinks", "ko": "레이디 드링크", "ja": "レディドリンク", "zh": "女士饮品", "th": "เลดี้ดริ้งก์"}, "items": [[{"en": "Lady drink", "ko": "레이디 드링크", "ja": "レディドリンク", "zh": "女士饮品", "th": "เลดี้ดริ้งก์"}, 195], ["Lady Blowjob", 220], [{"en": "Top shelf / cocktail", "ko": "탑 셸프 / 칵테일", "ja": "トップシェルフ / カクテル", "zh": "顶级酒 / 鸡尾酒", "th": "ท็อปเชลฟ์ / ค็อกเทล"}, 220]]}, {"cat": {"en": "Soft drinks", "ko": "소프트드링크", "ja": "ソフトドリンク", "zh": "软饮", "th": "ซอฟต์ดริ้งก์"}, "items": [["Coke", 85], ["Coke Light", 85], ["Coke Zero", 85], ["Sprite", 85], [{"en": "Ginger ale", "ko": "진저에일", "ja": "ジンジャーエール", "zh": "姜汁汽水", "th": "จินเจอร์เอล"}, 85], [{"en": "Schweppes lemon", "ko": "슈웹스 레몬", "ja": "シュウェップス レモン", "zh": "怡泉柠檬", "th": "ชเวปส์ เลมอน"}, 85], [{"en": "Orange juice", "ko": "오렌지 주스", "ja": "オレンジジュース", "zh": "橙汁", "th": "น้ำส้ม"}, 85], [{"en": "Apple juice", "ko": "사과 주스", "ja": "アップルジュース", "zh": "苹果汁", "th": "น้ำแอปเปิ้ล"}, 85], [{"en": "Cranberry juice", "ko": "크랜베리 주스", "ja": "クランベリージュース", "zh": "蔓越莓汁", "th": "น้ำแครนเบอร์รี่"}, 85], [{"en": "Pineapple juice", "ko": "파인애플 주스", "ja": "パイナップルジュース", "zh": "菠萝汁", "th": "น้ำสับปะรด"}, 85], [{"en": "Soda", "ko": "소다", "ja": "ソーダ", "zh": "苏打水", "th": "โซดา"}, 85], [{"en": "Tonic", "ko": "토닉", "ja": "トニック", "zh": "汤力水", "th": "โทนิค"}, 85], [{"en": "Water", "ko": "물", "ja": "お水", "zh": "水", "th": "น้ำเปล่า"}, 85], ["Red Bull", 85], ["Red Bull Original", 125]]}],
+  jobFlyer: "assets/img/recrutement.webp",   // flyer qui s'ouvre avec « สมัครงานร่วมทีมกับเรา »
 
   /* ---------- EVENTS ----------
      date = le jour de la soirée (AAAA-MM-JJ, heure de Bangkok).
@@ -98,6 +99,7 @@ window.WICKED = {
     { name: "Lady Shot Rack", price: "1,170", img: "assets/pack/lady-shot-rack.webp", thumb: "assets/pack/lady-shot-rack-s.webp" },
     { name: "Heart Rack",     price: "2,340", img: "assets/pack/heart-rack.webp",     thumb: "assets/pack/heart-rack-s.webp" },
     { name: "VIP Rack",       price: "4,680", img: "assets/pack/vip-rack.webp",       thumb: "assets/pack/vip-rack-s.webp", hot: true },
+    { name: "36 Shot Spiral Tower", price: "7,020", img: "assets/pack/spiral-tower.webp", thumb: "assets/pack/spiral-tower-s.webp" },
     { name: "Shot Tower",     price: "11,700", img: "assets/pack/shot-tower.webp",    thumb: "assets/pack/shot-tower-s.webp", top: true },
     { name: "Newbie Meet Up", when: "newbieWhen", img: "assets/pack/newbie-meetup.webp", thumb: "assets/pack/newbie-meetup-s.webp" }
   ],
@@ -106,7 +108,7 @@ window.WICKED = {
      *mot* = mot en vert néon */
   text: {
     en: {
-      menuBtn: "Menu", jobBtn: "สมัครงานร่วมทีมกับเรา",
+      menuBtn: "Menu", menuTitle: "Drink menu", menuNote: "Prices in THB", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "Soi 6 · Pattaya · 20+", enter: "Let's party", skip: "Skip", sound: "Sound",
       navBar: "The Bar", navEvents: "Events", navGirls: "Girls", navLive: "Live", navFind: "Find us",
       live: "LIVE", support: "Support the girls", supportShort: "Support",
@@ -132,7 +134,7 @@ window.WICKED = {
       follow: "Follow the madness", tbc: "to confirm", footer: "Drink responsibly · 20+ only · Soi 6, Pattaya"
     },
     ko: {
-      menuBtn: "메뉴", jobBtn: "สมัครงานร่วมทีมกับเรา",
+      menuBtn: "메뉴", menuTitle: "드링크 메뉴", menuNote: "가격 단위: 바트(THB)", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "소이 6 · 파타야 · 20+", enter: "파티 시작", skip: "건너뛰기", sound: "사운드",
       navBar: "바", navEvents: "이벤트", navGirls: "걸즈", navLive: "라이브", navFind: "오시는 길",
       live: "LIVE", support: "걸즈 응원하기", supportShort: "응원",
@@ -158,7 +160,7 @@ window.WICKED = {
       follow: "광란 팔로우", tbc: "확인 중", footer: "적당히 마셔요 · 20세 이상 · 파타야 소이 6"
     },
     ja: {
-      menuBtn: "メニュー", jobBtn: "สมัครงานร่วมทีมกับเรา",
+      menuBtn: "メニュー", menuTitle: "ドリンクメニュー", menuNote: "価格はタイバーツ（THB）", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "ソイ6 · パタヤ · 20+", enter: "パーティーへ", skip: "スキップ", sound: "サウンド",
       navBar: "バー", navEvents: "イベント", navGirls: "ガールズ", navLive: "ライブ", navFind: "アクセス",
       live: "LIVE", support: "ガールズを応援", supportShort: "応援",
@@ -184,7 +186,7 @@ window.WICKED = {
       follow: "マッドネスをフォロー", tbc: "確認中", footer: "お酒はほどほどに · 20歳以上 · パタヤ ソイ6"
     },
     zh: {
-      menuBtn: "菜单", jobBtn: "สมัครงานร่วมทีมกับเรา",
+      menuBtn: "菜单", menuTitle: "酒水单", menuNote: "价格单位：泰铢（THB）", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "Soi 6 · 芭提雅 · 20+", enter: "开始派对", skip: "跳过", sound: "声音",
       navBar: "酒吧", navEvents: "活动", navGirls: "美女", navLive: "直播", navFind: "位置",
       live: "直播", support: "支持美女们", supportShort: "支持",
@@ -210,7 +212,7 @@ window.WICKED = {
       follow: "关注我们", tbc: "待确认", footer: "理性饮酒 · 仅限 20 岁以上 · 芭提雅 Soi 6"
     },
     th: {
-      menuBtn: "เมนู", jobBtn: "สมัครงานร่วมทีมกับเรา",
+      menuBtn: "เมนู", menuTitle: "เมนูเครื่องดื่ม", menuNote: "ราคาเป็นบาท (THB)", jobBtn: "สมัครงานร่วมทีมกับเรา",
       introLine: "ซอย 6 · พัทยา · 20+", enter: "ไปปาร์ตี้กัน", skip: "ข้าม", sound: "เสียง",
       navBar: "บาร์", navEvents: "อีเวนต์", navGirls: "สาวๆ", navLive: "ไลฟ์", navFind: "แผนที่",
       live: "LIVE", support: "สนับสนุนสาวๆ", supportShort: "สนับสนุน",

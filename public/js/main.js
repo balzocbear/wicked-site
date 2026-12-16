@@ -342,7 +342,14 @@ safe(intro); safe(hero); safe(photos); safe(map); safe(applyLang); safe(observe)
 function topBtns(){
   const menuSrc = () => { const m = C.menu || {}; return m[document.documentElement.lang] || m[(window.LANG || '')] || m.en || ''; };
   const mb = $('#menuBtn'), jb = $('#jobBtn');
-  if (mb){ mb.hidden = !(C.menu && C.menu.en); mb.addEventListener('click', () => { const u = menuSrc(); if (u) lb([u], 0); }); }
+  const M = C.drinkMenu || [], d = $('#dmenu');
+  if (mb && d && M.length){ mb.hidden = false;
+    const tr = v => typeof v === 'string' ? v : (v[lang] || v.en);
+    const close = () => { d.hidden = true; document.body.style.overflow = ''; };
+    mb.addEventListener('click', () => { $('#dmCols').innerHTML = M.map(c => `<section class="dm-cat"><h3>${esc(tr(c.cat))}</h3>${c.items.map(([n, p]) => `<p><span>${esc(tr(n))}</span><b>${p}</b></p>`).join('')}</section>`).join(''); d.hidden = false; d.scrollTop = 0; document.body.style.overflow = 'hidden'; });
+    $('.dm-x').addEventListener('click', close); d.addEventListener('click', e => { if (e.target === d) close(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !d.hidden) close(); }); }
+  else if (mb){ mb.hidden = !(C.menu && C.menu.en); mb.addEventListener('click', () => { const u = menuSrc(); if (u) lb([u], 0); }); }
   if (jb){ jb.hidden = !C.jobFlyer; jb.addEventListener('click', () => lb([C.jobFlyer], 0)); }
 }
 safe(topBtns);
